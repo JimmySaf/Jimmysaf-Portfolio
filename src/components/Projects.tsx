@@ -120,7 +120,7 @@ const projects: Project[] = [
       "International Payments",
       "Responsive Design",
     ],
-    liveUrl: "https://brenda-wellness.vercel.app/",
+    liveUrl: "https://www.brendawellnessonline.com/./",
   },
 
   {
